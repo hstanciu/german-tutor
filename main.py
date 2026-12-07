@@ -3,7 +3,9 @@ import ollama
 
 """
 This is a basic bot for German conversation.
-It is using models installed locally in Ollama platform. The embeddings are filtered out if present 
+It is using models installed locally in Ollama platform. 
+
+The embeddings are filtered out if present.
 
 """
 st.title("Ein Konversationsbot")
